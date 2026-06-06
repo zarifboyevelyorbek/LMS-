@@ -1,0 +1,136 @@
+{
+  "foydalanuvchilar": [
+    {
+      "id": 1,
+      "ism": "Administrator",
+      "login": "admin",
+      "parol": "$2a$10$IotaZNgbVMo6jksLJ4DhHe1NhlAn5XC8BSjfwNqaDJtkOq63NtIti",
+      "rol": "admin",
+      "guruh": null
+    },
+    {
+      "id": 2,
+      "ism": "Abdullayev Sardor",
+      "login": "sardor",
+      "parol": "$2a$10$mY8xf1litUdPOPcAy5cg.e.HUEy5KKecFTeQoTeNg4Ax.3dnHlUDC",
+      "rol": "oquvchi",
+      "guruh": "A"
+    },
+    {
+      "id": 3,
+      "ism": "Hasanova Nilufar",
+      "login": "nilufar",
+      "parol": "$2a$10$xn38fIto7wtsEJ1.6aEcsOLTjgbTXE7H8leE/piJKqsvRnrMf/Q.S",
+      "rol": "oquvchi",
+      "guruh": "B"
+    }
+  ],
+  "guruhlar": [
+    {
+      "id": "A",
+      "nomi": "Guruh A",
+      "fan": "Python",
+      "oquvchi_id": 2
+    },
+    {
+      "id": "B",
+      "nomi": "Guruh B",
+      "fan": "Web",
+      "oquvchi_id": 3
+    },
+    {
+      "id": "C",
+      "nomi": "Guruh C",
+      "fan": "Design",
+      "oquvchi_id": null
+    }
+  ],
+  "talabalar": [
+    {
+      "id": 1,
+      "ism": "Aziz Karimov",
+      "guruh": "A",
+      "ota_ona_tel": "",
+      "ota_ona_chat_id": null
+    },
+    {
+      "id": 2,
+      "ism": "Barno Yusupova",
+      "guruh": "A",
+      "ota_ona_tel": "",
+      "ota_ona_chat_id": null
+    },
+    {
+      "id": 3,
+      "ism": "Davron Toshmatov",
+      "guruh": "A",
+      "ota_ona_tel": "",
+      "ota_ona_chat_id": null
+    },
+    {
+      "id": 4,
+      "ism": "Gulnora Rashidova",
+      "guruh": "A",
+      "ota_ona_tel": "",
+      "ota_ona_chat_id": null
+    },
+    {
+      "id": 5,
+      "ism": "Hamid Normatov",
+      "guruh": "A",
+      "ota_ona_tel": "",
+      "ota_ona_chat_id": null
+    },
+    {
+      "id": 6,
+      "ism": "Laziz Abdullayev",
+      "guruh": "B",
+      "ota_ona_tel": "",
+      "ota_ona_chat_id": null
+    },
+    {
+      "id": 7,
+      "ism": "Malika Hasanova",
+      "guruh": "B",
+      "ota_ona_tel": "",
+      "ota_ona_chat_id": null
+    },
+    {
+      "id": 8,
+      "ism": "Nodira Ergasheva",
+      "guruh": "B",
+      "ota_ona_tel": "",
+      "ota_ona_chat_id": null
+    },
+    {
+      "id": 9,
+      "ism": "Otabek Qodirov",
+      "guruh": "B",
+      "ota_ona_tel": "",
+      "ota_ona_chat_id": null
+    },
+    {
+      "id": 10,
+      "ism": "Umida Nazarova",
+      "guruh": "C",
+      "ota_ona_tel": "",
+      "ota_ona_chat_id": null
+    },
+    {
+      "id": 11,
+      "ism": "Vohid Rustamov",
+      "guruh": "C",
+      "ota_ona_tel": "",
+      "ota_ona_chat_id": null
+    },
+    {
+      "id": 12,
+      "ism": "Zafar Bobojonov",
+      "guruh": "C",
+      "ota_ona_tel": "",
+      "ota_ona_chat_id": null
+    }
+  ],
+  "yoqlamalar": [],
+  "telegram_chats": []
+}
