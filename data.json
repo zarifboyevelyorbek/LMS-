@@ -129,8 +129,124 @@
       "guruh": "C",
       "ota_ona_tel": "",
       "ota_ona_chat_id": null
+    },
+    {
+      "id": 13,
+      "ism": "zarifboyev elyorbek",
+      "guruh": "A",
+      "ota_ona_chat_id": 8056527726,
+      "ota_ona_tel": "+998938652008"
+    },
+    {
+      "id": 14,
+      "ism": "zarifboyev elyorbek",
+      "guruh": "A",
+      "ota_ona_chat_id": 6668720224,
+      "ota_ona_tel": "+998972015008"
+    },
+    {
+      "id": 15,
+      "ism": "Otaxonova Farangiz",
+      "guruh": "A",
+      "ota_ona_chat_id": null
     }
   ],
-  "yoqlamalar": [],
-  "telegram_chats": []
+  "yoqlamalar": [
+    {
+      "sana": "2026-06-08",
+      "talaba_id": 1,
+      "holat": "keldi",
+      "vaqt": "2026-06-08T06:16:27.690Z"
+    },
+    {
+      "sana": "2026-06-08",
+      "talaba_id": 2,
+      "holat": "keldi",
+      "vaqt": "2026-06-08T06:16:27.691Z"
+    },
+    {
+      "sana": "2026-06-08",
+      "talaba_id": 3,
+      "holat": "keldi",
+      "vaqt": "2026-06-08T06:16:27.691Z"
+    },
+    {
+      "sana": "2026-06-08",
+      "talaba_id": 4,
+      "holat": "keldi",
+      "vaqt": "2026-06-08T06:16:27.691Z"
+    },
+    {
+      "sana": "2026-06-08",
+      "talaba_id": 5,
+      "holat": "keldi",
+      "vaqt": "2026-06-08T06:16:27.691Z"
+    },
+    {
+      "sana": "2026-06-09",
+      "talaba_id": 1,
+      "holat": "keldi",
+      "vaqt": "2026-06-09T06:37:12.622Z"
+    },
+    {
+      "sana": "2026-06-09",
+      "talaba_id": 2,
+      "holat": "keldi",
+      "vaqt": "2026-06-09T06:37:12.622Z"
+    },
+    {
+      "sana": "2026-06-09",
+      "talaba_id": 3,
+      "holat": "kech",
+      "vaqt": "2026-06-09T06:37:12.622Z"
+    },
+    {
+      "sana": "2026-06-09",
+      "talaba_id": 4,
+      "holat": "kech",
+      "vaqt": "2026-06-09T06:37:12.622Z"
+    },
+    {
+      "sana": "2026-06-09",
+      "talaba_id": 5,
+      "holat": "keldi",
+      "vaqt": "2026-06-09T06:37:12.622Z"
+    },
+    {
+      "sana": "2026-06-09",
+      "talaba_id": 13,
+      "holat": "keldi",
+      "vaqt": "2026-06-09T06:37:12.622Z"
+    },
+    {
+      "sana": "2026-06-09",
+      "talaba_id": 14,
+      "holat": "keldi",
+      "vaqt": "2026-06-09T06:43:33.259Z"
+    },
+    {
+      "sana": "2026-06-09",
+      "talaba_id": 15,
+      "holat": "keldi",
+      "vaqt": "2026-06-09T08:17:40.662Z"
+    }
+  ],
+  "telegram_chats": [
+    {
+      "chat_id": 6668720224,
+      "first_name": "Zarifboyev",
+      "username": "zar1fboyev_01",
+      "faol": true,
+      "rol": "ota_ona",
+      "talaba_id": 14
+    },
+    {
+      "chat_id": 8056527726,
+      "first_name": "Venera🪐",
+      "username": "f_arangiz1",
+      "faol": true,
+      "rol": "ota_ona",
+      "talaba_id": 13
+    }
+  ]
 }

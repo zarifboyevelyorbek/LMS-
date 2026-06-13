@@ -1,17 +1,21 @@
 {
   "name": "yoqlama-backend",
   "version": "2.0.0",
-  "description": "Yoqlama tizimi backend - avtorizatsiya va rollar bilan",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "db:migrate": "prisma migrate deploy",
+    "db:seed": "node prisma/seed.js",
+    "db:generate": "prisma generate"
   },
   "dependencies": {
+    "@prisma/client": "^5.10.2",
     "bcryptjs": "^2.4.3",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "jsonwebtoken": "^9.0.2",
-    "node-telegram-bot-api": "^0.67.0"
+    "node-telegram-bot-api": "^0.67.0",
+    "prisma": "^5.10.2"
   }
 }

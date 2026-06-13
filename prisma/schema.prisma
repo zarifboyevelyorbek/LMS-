@@ -1,0 +1,67 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Foydalanuvchi {
+  id    Int     @id @default(autoincrement())
+  ism   String
+  login String  @unique
+  parol String
+  rol   String
+  guruh String?
+
+  @@map("foydalanuvchilar")
+}
+
+model Guruh {
+  id           String   @id
+  nomi         String
+  fan          String?
+  oquvchi_id   Int?
+  dars_vaqti   String?
+  dars_kunlari String?
+  talabalar    Talaba[]
+
+  @@map("guruhlar")
+}
+
+model Talaba {
+  id              Int       @id @default(autoincrement())
+  ism             String
+  guruhId         String
+  ota_ona_tel     String?
+  ota_ona_chat_id BigInt?
+  guruh           Guruh     @relation(fields: [guruhId], references: [id], onDelete: Cascade, onUpdate: NoAction)
+  yoqlamalar      Yoqlama[]
+
+  @@map("talabalar")
+}
+
+model Yoqlama {
+  id        Int       @id @default(autoincrement())
+  sana      String
+  talaba_id Int
+  holat     String
+  vaqt      DateTime? @default(now()) @db.Timestamp(6)
+  talaba    Talaba    @relation(fields: [talaba_id], references: [id], onDelete: Cascade, onUpdate: NoAction)
+
+  @@unique([sana, talaba_id])
+  @@map("yoqlamalar")
+}
+
+model TelegramChat {
+  id         Int      @id @default(autoincrement())
+  chat_id    BigInt   @unique
+  first_name String?
+  username   String?
+  faol       Boolean? @default(true)
+  rol        String
+  talaba_id  Int?
+
+  @@map("telegram_chats")
+}
